@@ -72,10 +72,6 @@ To deploy this application locally:
 3.  **Configure Environment**: Create a `.env` file and add your `API_KEY` for the Google Gemini API.
 4.  **Run Development Server**: Execute `npm start`
 
-## License
-
-This project is distributed under the MIT License. See `LICENSE` for more information.
-
 ---
 <div align="center">
   <sub>Designed & Engineered for the Future of Education</sub>
